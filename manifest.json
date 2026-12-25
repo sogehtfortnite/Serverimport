@@ -1,0 +1,12 @@
+{
+  "name": "ServerBackupImport",
+  "version": "1.0.0",
+  "description": "Importiert Endcord-Serverbackups aus einer JSON-Datei im aktuellen Serverkanal.",
+  "authors": [
+    {
+      "name": "sogehtfortnite"
+    }
+  ],
+  "main": "index.js",
+  "hash": "41fa83cf6b54a50ac7f81b1ee8ce6042414ee5d9f14c9e2e712a4ea6f3498d67"
+}
